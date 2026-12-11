@@ -2,7 +2,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tiktok-username-sniper",
-  "main": "index.js",
+  "main": "index.js/Index.js"
   "compatibility_date": "2026-12-11"
 }
 
